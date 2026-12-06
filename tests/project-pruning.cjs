@@ -12,11 +12,11 @@ for (const id of ['project-analytics', 'project-covid', 'project-security', 'pro
 const continuumStart = html.indexOf('<article class="agent-card agent-card--case"');
 const continuumEnd = html.indexOf('</article>', continuumStart);
 const continuumCard = html.slice(continuumStart, continuumEnd);
-assert.match(continuumCard, /https:\/\/github\.com\/MythriP\/continuum/, 'Continuum GitHub link is on the highlight card');
-assert.match(continuumCard, /Explore Continuum on GitHub/i, 'the repository link has a clear label');
+assert.doesNotMatch(continuumCard, /Explore Continuum on GitHub/i, 'the Continuum card has no GitHub link');
+assert.match(continuumCard, /data-case-open="case-continuum"/, 'the Continuum card opens its case study');
 const modalStart = html.indexOf('<dialog id="case-continuum"');
 const modalEnd = html.indexOf('</dialog>', modalStart);
 const caseStudy = html.slice(modalStart, modalEnd);
 assert.doesNotMatch(caseStudy, /github\.com\/MythriP\/continuum/i, 'the repository link is not inside the case study');
 
-console.log('PASS: requested project cards are removed and Continuum GitHub is on its highlight card.');
+console.log('PASS: requested project cards are removed and the Continuum card opens its case study.');

@@ -16,11 +16,27 @@
       });
     }
   }, { rootMargin: '-20% 0px -55% 0px' });
-  ['intro', 'about', 'skills', 'experience', 'featured', 'projects', 'beyond'].forEach(id => sectionObserver.observe(document.getElementById(id)));
+  ['intro', 'featured', 'projects', 'experience', 'education', 'skills', 'about'].forEach(id => { const el = document.getElementById(id); if (el) sectionObserver.observe(el); });
+
+  // My stack: pick a chip to see where it was used. Chips stay plain text without JS.
+  const stackChips = [...document.querySelectorAll('.stack-chips-row button')];
+  const stackName = document.querySelector('[data-stack-name]');
+  const stackUsed = document.querySelector('[data-stack-used]');
+  const selectChip = chip => {
+    stackChips.forEach(c => c.setAttribute('aria-pressed', String(c === chip)));
+    stackName.textContent = chip.textContent;
+    stackUsed.replaceChildren(...chip.dataset.used.split(' | ').map(text => { const li = document.createElement('li'); li.textContent = text; return li; }));
+  };
+  if (stackChips.length && stackName && stackUsed) {
+    stackChips.forEach(chip => chip.addEventListener('click', () => selectChip(chip)));
+    selectChip(stackChips[0]);
+  }
 
   // Company tabs enhance ordinary articles; every role stays readable without JS.
+  // The timeline layout shows every role at once, so tabs only build when panels exist.
   const experiencePanels = [...document.querySelectorAll('.experience')];
   const tabList = document.querySelector('.experience-tabs');
+  if (experiencePanels.length && tabList) {
   let selectedExperience = experiencePanels[0].id;
   const activateExperience = (id, focus = false) => {
     selectedExperience = id;
@@ -65,6 +81,7 @@
     const panel = experiencePanels.find(panel => `#${panel.id}` === location.hash);
     if (panel) { activateExperience(panel.id); panel.scrollIntoView({ block: 'start' }); }
   });
+  }
 
   // Build a halftone portrait directly from Mythri's original photo.
   // Spring motion runs only while visible, and settles when the pointer leaves.

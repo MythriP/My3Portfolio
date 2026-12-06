@@ -72,9 +72,9 @@
   const keys = new Set(), touches = new Set();
   const stops = [
     { id: 'hello-spark', selector: '.hero-footer', label: 'Hello, human!', fraction: .68 },
-    { id: 'skills-spark', selector: '#skills h2', label: 'A few tools I reach for', fraction: .18 },
+    { id: 'work-spark', selector: '#featured h2', label: 'Running in production', fraction: .18 },
+    { id: 'projects-spark', selector: '#projects h2', label: 'Side quests', fraction: .3 },
     { id: 'experience-spark', selector: '#experience h2', label: 'Things I’ve helped build', fraction: .61 },
-    { id: 'projects-spark', selector: '#project-toxicology h3', label: 'A little more possibility', fraction: .3 },
     { id: 'human-spark', selector: '#beyond h2', label: 'The whole human', fraction: .72 }
   ];
   let active = false, paused = false, world, raf = 0, lastTime = 0, elapsed = 0, jumpQueued = false, routeSeed = 72831;
@@ -82,7 +82,7 @@
   const documentBox = selector => { const r = document.querySelector(selector).getBoundingClientRect(); return { x: r.left, y: r.top + scrollY, bottom: r.bottom + scrollY }; };
   function layout() {
     const hello = documentBox('.hello');
-    const actions = documentBox('.hero-actions'), about = documentBox('#about h2');
+    const actions = documentBox('.hero-actions'), about = documentBox('#featured h2');
     return { seed: routeSeed, spawn: { id: 'spawn', x: hello.x, y: hello.y + 12 }, waypoints: [{id:'explore-work',x:actions.x + 45,y:actions.bottom + 14},{id:'turn-back',x:Math.max(18,actions.x-35),y:actions.bottom+120},{id:'about-entry',x:about.x,y:about.bottom+15}], stops: stops.map(stop => ({ ...stop, x: clamp(innerWidth * stop.fraction, 18, innerWidth - 132), y: documentBox(stop.selector).bottom + 24 })), endY: documentBox('#contact').y + 80 };
   }
   function rebuild() {

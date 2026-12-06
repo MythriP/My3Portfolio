@@ -4,8 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a192f">
-  <meta name="description" content="Hello humans!! I'm Mythri Popuri — engineer, creative collaborator, and curious builder. Explore my projects, experience, and a little beautifully unstructured chaos.">
-  <title>Mythri Popuri</title>
+  <meta name="description" content="Mythri Popuri, AI Engineer in Dallas, TX. I build practical, production AI systems: multi-agent workflows, MCP integrations, evaluation, and SDKs in Python on AWS.">
+  <title>Mythri Popuri — AI Engineer</title>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://my3portfolio.vercel.app/">
+  <meta property="og:title" content="Mythri Popuri — AI Engineer">
+  <meta property="og:description" content="Practical, production AI systems: multi-agent workflows, MCP integrations, evaluation, and SDKs.">
+  <meta property="og:image" content="https://my3portfolio.vercel.app/assets/css/images/small-intro.jpg">
+  <meta name="twitter:card" content="summary">
   <link rel="icon" href="assets/favicon.svg?v=9" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,11 +20,12 @@
   <link rel="stylesheet" href="assets/css/theme.css?v=11">
   <link rel="stylesheet" href="assets/css/featured.css?v=15">
   <link rel="stylesheet" href="assets/css/case-study.css?v=4">
-  <script src="assets/js/portfolio.js?v=12" defer></script>
+  <link rel="stylesheet" href="assets/css/recruiter.css?v=6">
+  <script src="assets/js/portfolio.js?v=14" defer></script>
   <script src="assets/js/featured-sequence.js?v=3" defer></script>
-  <script src="assets/js/featured.js?v=3" defer></script>
-  <script src="assets/js/platform-game.js?v=9" defer></script>
-  <script src="assets/js/case-study.js?v=2" defer></script>
+  <script src="assets/js/featured.js?v=4" defer></script>
+  <script src="assets/js/platform-game.js?v=10" defer></script>
+  <script src="assets/js/case-study.js?v=3" defer></script>
   <script src="assets/js/analytics.js" defer></script>
 </head>
 <body>
@@ -26,11 +33,11 @@
   <header class="site-header">
     <a class="wordmark" href="#intro" aria-label="My3 home">My<span>3</span></a>
     <nav aria-label="Main navigation">
-      <a href="#about">about me</a><a href="#skills">skills</a><a href="#experience">experience</a><a href="#featured">highlights</a><a href="#projects">projects</a><a class="daily-nav" href="DailyMy3.html">the unstructured zone <span aria-hidden="true">↗</span></a>
+      <a href="#featured">selected work</a><a href="#projects">fun work</a><a href="#experience">experience</a><a href="#skills">stack</a><a href="#about">about</a><a class="resume-nav" href="assets/resume/Mythri_Popuri_AI_Engineer.pdf" target="_blank" rel="noopener">Resume</a><a class="daily-nav" href="DailyMy3.html">the unstructured zone <span aria-hidden="true">↗</span></a>
     </nav>
     <button id="game-toggle" class="game-toggle" role="switch" aria-checked="false" aria-controls="platform-game" hidden><span class="toggle-track" aria-hidden="true"><span></span></span><span>game mode <b id="game-state">off</b></span></button>
   </header>
-  <aside class="side-index" aria-label="Page sections"><a href="#intro" aria-label="Introduction" class="active">00</a><a href="#about" aria-label="About me">01</a><a href="#skills" aria-label="Skills">02</a><a href="#experience" aria-label="Work experience">03</a><a href="#featured" aria-label="Highlights">04</a><a href="#projects" aria-label="Projects">05</a><a href="#beyond" aria-label="Beyond work">06</a></aside>
+  <aside class="side-index" aria-label="Page sections"><a href="#intro" aria-label="Introduction" class="active">00</a><a href="#featured" aria-label="Selected work">01</a><a href="#projects" aria-label="Fun work">02</a><a href="#experience" aria-label="Experience">03</a><a href="#education" aria-label="Education">04</a><a href="#skills" aria-label="My stack">05</a><a href="#about" aria-label="About me">06</a></aside>
   <aside class="contact-rail" aria-label="Contact links">
     <a href="https://www.linkedin.com/in/mythripopuri" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8.7H2V22h3.2V8.7ZM3.6 2a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM22 14.4c0-4-2.1-5.9-4.8-5.9a4.1 4.1 0 0 0-3.7 2V8.7h-3.2V22h3.2v-7.4c0-2 .4-3.8 2.8-3.8s2.4 2.2 2.4 3.9V22H22v-7.6Z"/></svg><span>LinkedIn</span></a>
     <a href="https://github.com/MythriP" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.7 1.3 3.3 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.1 4.2 18 4.5 18 4.5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.4 5.8.4.3.8 1 .8 2v3.3c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg><span>GitHub</span></a>
@@ -39,13 +46,17 @@
   <main id="main">
     <section id="intro" class="hero section-shell">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> ENGINEER · CREATIVE BUILDER · VERY HUMAN</p>
+        <p class="eyebrow"><span class="status-dot"></span> AI ENGINEER · PRODUCTION AI · AGENTS</p>
         <p class="handwritten hello">Hello humans!! <span aria-hidden="true">↴</span></p>
-        <h1>I'm Mythri<span class="coral">.</span><br><span class="hero-alias">You can call me <em>My3.</em></span></h1>
-        <p class="hero-description">I build AI that does things.<br>And the tools that help people do things with AI.</p>
-        <p class="hero-note">A little logic, a lot of curiosity, and occasionally a<br class="desktop-break"> “wait… what if we tried this?” at 2 AM.</p>
-        <div class="hero-actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a><a class="text-link" href="mailto:heymythri@gmail.com">Let's talk <span aria-hidden="true">↗</span></a></div>
-        <div class="availability"><span class="tiny-star" aria-hidden="true">✳</span><span>Open to opportunities<br><span class="opportunity-aside">(honestly, any opportunity that challenges me and some good conversations).</span></span></div>
+        <p class="hero-name">I'm Mythri<span class="coral">.</span> You can call me <em>My3.</em></p>
+        <h1 class="hero-statement">I build <span class="hero-accent">practical AI systems</span> that hold up in the real world.</h1>
+        <div class="hero-actions"><a class="button primary" href="#featured">See my work <span aria-hidden="true">↘</span></a><a class="text-link" href="assets/resume/Mythri_Popuri_AI_Engineer.pdf" download="Mythri_Popuri_AI_Engineer.pdf">Download resume <span aria-hidden="true">↓</span></a><a class="text-link" href="mailto:heymythri@gmail.com">Let's talk <span aria-hidden="true">↗</span></a></div>
+        <dl class="hero-impact" aria-label="Engineering impact">
+          <div><dt>$750K</dt><dd>revenue from team deliveries</dd></div>
+          <div><dt>35%</dt><dd>shorter review cycles</dd></div>
+          <div><dt>3,000+</dt><dd>engineers in the rollout business unit</dd></div>
+        </dl>
+        <div class="availability"><span class="status-dot" aria-hidden="true"></span><span><strong>Open to work</strong> · Dallas, TX · happy to relocate</span></div>
       </div>
       <div class="portrait-composition">
         <span class="portrait-star" aria-hidden="true">✳</span><span class="orbit orbit-one" aria-hidden="true"></span><span class="orbit orbit-two" aria-hidden="true"></span>
@@ -56,60 +67,24 @@
       </div>
       <div class="hero-footer"><span>Currently building at <strong>InRhythm</strong></span><a href="#about">There's more down here <span aria-hidden="true">↓</span></a><div><a href="https://github.com/MythriP" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/mythripopuri" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
     </section>
-    <div class="ribbon" aria-label="Engineer, maker, problem solver, collaborator, always curious"><div><span>ENGINEER</span><b>✳</b><span>MAKER</span><b>✳</b><span>PROBLEM SOLVER</span><b>✳</b><span>COLLABORATOR</span><b>✳</b><span>ALWAYS CURIOUS</span><b>✳</b></div></div>
-    <section id="about" class="section-shell about-section">
-      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><span class="handwritten">a few things about me</span></div>
-      <div class="about-grid">
-        <h2>About me.</h2>
-        <div class="about-copy"><p class="large-copy">Heya!! I’m a person who likes taking a complicated problem and making something useful out of it.</p><p>That might mean an agent workflow, a real-time speech integration, or tracing a stubborn bug until the whole thing finally clicks. <em>I build things, break things (well, strategically),</em> and care about what happens after the demo.</p><p>My work lives where <strong>AI, software, and people</strong> meet. I like the messy middle: turning an idea into a working system, testing the assumptions, and helping someone else feel confident using it.</p><p>Outside the code? Sketches, half-finished experiments, and a proud collection of participation ribbons. <a class="inline-link" href="DailyMy3.html">There’s a whole page for that ↗</a></p></div>
-      </div>
-    </section>
-    <section id="skills" class="section-shell skills-section">
-      <div class="section-heading"><p class="eyebrow">02 / SKILLS</p><span class="handwritten">a few tools I reach for</span></div>
-      <h2>Skills.</h2>
-      <div class="skills-grid">
-        <div class="skill-group"><h3>Languages</h3><p>Python · TypeScript · JavaScript · Java · SQL · Bash</p></div>
-        <div class="skill-group"><h3>AI &amp; machine learning</h3><p>RAG · LangChain · LangGraph · LLM evaluation · MCP · PyTorch</p></div>
-        <div class="skill-group"><h3>Applications &amp; APIs</h3><p>React · FastAPI · Django · Spring Boot · Node.js · SDK development · API integration</p></div>
-        <div class="skill-group"><h3>Data &amp; retrieval</h3><p>PostgreSQL · Redis · MongoDB · Elasticsearch · Pinecone</p></div>
-        <div class="skill-group"><h3>Cloud &amp; delivery</h3><p>AWS · Docker · GitHub Actions · Jenkins · CI/CD · Linux</p></div>
-        <div class="skill-group"><h3>Evaluation &amp; real-time systems</h3><p>pytest · JUnit · LiveKit · Pipecat · WebRTC</p></div>
-      </div>
-    </section>
-    <section id="experience" class="experience-section"><div class="section-shell">
-      <div class="section-heading"><p class="eyebrow">03 / EXPERIENCE</p></div>
-      <div class="section-title-row"><h2>Work experience.</h2></div>
-      <div class="experience-tabs" role="tablist" aria-label="Select a company" aria-orientation="vertical" hidden></div>
-      <div class="experience-list">
-        <article class="experience" id="work-inrhythm" data-company="InRhythm"><div class="experience-panel-heading"><img class="experience-logo" src="assets/css/images/inrhythm.svg" alt="InRhythm logo" loading="lazy"><h3 class="experience-heading"><strong>InRhythm <small class="now-badge">NOW</small></strong><span>AI Engineer</span></h3><span class="experience-date">MAY 2026 — PRESENT</span></div><div class="experience-body"><ul><li>Built a clearer path for teams to trust AI-generated changes by connecting specifications, code, tests, and independent review. In internal comparisons, the workflow cut time to review-ready changes by <strong>35%</strong>.</li><li>Created a payment-code evaluation harness that checks <strong>8 failure modes</strong>. It surfaced defects even when unit tests reported <strong>100% coverage</strong>.</li><li>Helped bring agent workflows to <strong>30+ engineering teams</strong> across financial-services work. Along the way, I debugged builds, hooks, and tests with engineers and turned recurring fixes into reusable checks.</li></ul><div class="tags"><span>Agentic workflows</span><span>AI evaluation</span><span>Developer tooling</span></div></div></article>
-        <article class="experience" id="work-pinch" data-company="Pinch"><div class="experience-panel-heading"><img class="experience-logo" src="assets/css/images/pinch.png" alt="Pinch logo" loading="lazy"><h3 class="experience-heading"><strong>Pinch <small>YC W25</small></strong><span>Technical Associate - Developer Experience</span></h3><span class="experience-date">NOV 2025 — MAY 2026</span></div><div class="experience-body"><ul><li>Made Pinch’s real-time speech translation easier to adopt: shipped the Python SDK, Node.js demo, and packaged LiveKit and Pipecat plugins, with streaming examples and guides supporting <strong>10+ integrations</strong>.</li><li>Partnered with ML and platform engineers to refine streaming and API behavior, helping bring speech-to-speech latency to about <strong>3 seconds</strong>. I also traced developer issues through logs and API behavior, resolving <strong>90%+ of reported integration issues</strong> and guiding users through testing.</li><li>Built a four-stage video pipeline with writer and critic agents plus human approval, turning AI research into narrated videos in as little as <strong>5 minutes</strong>.</li></ul><div class="tags"><span>Python SDK</span><span>Real-time AI</span><span>Multi-agent systems</span></div><a class="experience-demo" href="https://www.linkedin.com/posts/startpinch_introducing-the-python-sdk-for-pinch-activity-7427003529220861954-OQ7z" target="_blank" rel="noopener noreferrer">Watch my demo video <span aria-hidden="true">↗</span></a></div></article>
-        <article class="experience" id="work-launchx" data-company="LaunchX"><div class="experience-panel-heading"><img class="experience-logo" src="assets/css/images/launchx1.jpeg" alt="Mythri at LaunchX" loading="lazy"><h3 class="experience-heading"><strong>LaunchX</strong><span>AI and Data</span></h3><span class="experience-date">JUN 2025 — AUG 2025</span></div><div class="experience-body"><ul><li>Turned a hard-to-coordinate calendar into workable schedules: combined Pinecone retrieval with deterministic constraint solving to cut manual planning by <strong>70% for 50+ interns</strong>.</li><li>Built a React and Tailwind dashboard that made availability easier to follow and schedule changes easier for teams to manage.</li><li>Worked directly with teams as they used the scheduling and AI workflows, troubleshooting issues and improving the experience from their feedback.</li></ul></div></article>
-        <article class="experience" id="work-unt" data-company="UNT"><div class="experience-panel-heading"><img class="experience-logo" src="assets/css/images/lspark1.jpeg" alt="University of North Texas Libraries" loading="lazy"><h3 class="experience-heading"><strong>University of North Texas</strong><span>Software Developer Graduate Assistant</span></h3><span class="experience-date">AUG 2023 — MAY 2025</span></div><div class="experience-body"><ul><li>Reworked library room booking around LDAP sign-in and live conflict checks, reducing double bookings by <strong>45% across 5K+ reservations</strong>.</li><li>Kept campus services connected and available: maintained AWS applications used by <strong>20+ departments</strong> and integrated library and Student Financial Services systems with OAuth 2.0 for <strong>20K+ users</strong>.</li><li>Resolved <strong>150+ support tickets</strong> and helped students and staff use Makerspace equipment, including Cura, 3D printers, laser cutters, and CNC machines.</li></ul></div></article>
-        <article class="experience" id="work-berkeley" data-company="UC Berkeley"><div class="experience-panel-heading"><img class="experience-logo" src="assets/css/images/pic02.jpg" alt="University of California, Berkeley" loading="lazy"><h3 class="experience-heading"><strong>University of California, Berkeley</strong><span>Data and Technology Intern</span></h3><span class="experience-date">JUN 2024 — AUG 2024</span></div><div class="experience-body"><ul><li>Built a personalized recommendation engine with PyTorch, FastAPI, PostgreSQL, and Redis, scoring user-item pairs from skills, interests, and feedback signals to reach a <strong>91% positive relevance rating</strong>.</li><li>Created a Flask retrieval-augmented chatbot connected to Airtable APIs, helping people find relevant university information through a conversational interface.</li></ul></div></article>
-        <article class="experience" id="work-cognizant" data-company="Cognizant"><div class="experience-panel-heading"><img class="experience-logo" src="assets/css/images/cog.jpg" alt="Cognizant logo" loading="lazy"><h3 class="experience-heading"><strong>Cognizant</strong><span>Programmer Analyst</span></h3><span class="experience-date">JUN 2022 — MAY 2023</span></div><div class="experience-body"><ul><li>Built Java and Spring Boot microservices and REST APIs that supported pharmaceutical content review, approval, and compliance workflows, with MongoDB and Kafka integrations.</li><li>Improved API performance and automated delivery for Dockerized applications with Jenkins and CI/CD pipelines, contributing to a <strong>25% faster release cycle</strong>.</li></ul></div></article>
-      </div>
-    </div></section>
+
     <section id="featured" class="section-shell featured-section" aria-labelledby="featured-heading">
-      <div class="section-heading"><p class="eyebrow">04 / HIGHLIGHTS</p><span class="handwritten">here’s how it comes together ↴</span></div>
-      <h2 id="featured-heading">Highlights.</h2>
+      <div class="section-heading"><p class="eyebrow">01 / SELECTED WORK</p></div>
+      <div class="section-title-row role-intro"><h2 id="featured-heading">Selected work.</h2><p>Production systems and the engineering decisions behind them.</p></div>
       <article class="framework-feature" aria-labelledby="framework-title">
         <div class="feature-intro">
-          <p class="feature-kicker">InRhythm</p>
+          <p class="feature-kicker">In production · InRhythm</p>
           <h3 id="framework-title">Enterprise agentic framework<span>.</span></h3>
-          <p class="feature-description">A spec is the start. <span>The interesting part is what happens next.</span></p>
-          <p class="feature-contribution">I built validation workflows that connect specifications, AI-generated code, test evidence, and independent review—so engineers can see what’s ready and what still needs work.</p>
+          <p class="feature-description">A team of agents that takes engineers <span>from a spec to a reviewed implementation.</span></p>
+          <p class="feature-contribution">Planner, developer, test, debugger, and independent reviewer agents work from one specification. Every change is security-scanned in CI/CD like any other code, and a person makes the final call.</p>
+          <div class="impact-stat"><strong>35%</strong><span>shorter review cycles<small>across a business unit of 3,000+ engineers, with wider rollout underway</small></span></div>
+          <p class="feature-role"><b>My part</b> I built the review workflow and the security scans, tested the framework end to end, and installed and rolled it out at two enterprise clients.</p>
+          <div class="feature-actions"><button type="button" class="feature-cta case-trigger" data-case-open="case-workbench" aria-haspopup="dialog">Read the case study <span aria-hidden="true">↗</span></button></div>
+          <ul class="stack-chips" aria-label="Technologies"><li>Python</li><li>Claude Code</li><li>MCP</li><li>Multi-agent orchestration</li><li>CI/CD</li></ul>
         </div>
         <div class="framework-demo" aria-label="Animated example of the engineering workflow">
-          <div class="demo-toolbar"><span><i aria-hidden="true"></i> FROM INTENT TO EVIDENCE</span><div class="demo-controls" hidden><button type="button" data-demo-pause>Pause</button><button type="button" data-demo-replay aria-label="Replay workflow animation">Replay ↻</button></div></div>
-          <div class="demo-panels">
-            <div class="demo-editor" aria-label="Illustrative terminal session">
-              <div class="terminal-chrome"><span class="terminal-lights" aria-hidden="true"><i></i><i></i><i></i></span><span>mythri / session-refund</span><span>zsh</span></div>
-              <div class="terminal-session"><span class="terminal-emblem" aria-hidden="true">✳</span><div><strong>Let’s build something.</strong><span>~/engineering/refunds <b>⎇ feature/refunds</b></span></div></div>
-              <div class="terminal-viewport" tabindex="0" aria-label="Animated terminal output for an illustrative engineering workflow."><div class="terminal-history" aria-hidden="true"><p class="terminal-fallback">❯ Add a refund endpoint. Repeated requests must never issue a second refund.</p><p class="terminal-fallback">Specify → plan → build → test → repair → review.</p></div></div>
-              <div class="terminal-status"><span><i aria-hidden="true"></i> <span data-terminal-status>Ready for a specification</span></span><span data-terminal-counter>0 checks</span></div>
-            </div>
-            <div class="demo-architecture" aria-hidden="true">
-              <div class="demo-panel-label"><span>UNDER THE HOOD</span><span class="graph-status">AGENT EXECUTION MAP</span></div>
+          <div class="demo-toolbar"><span><i aria-hidden="true"></i> UNDER THE HOOD</span><div class="demo-controls" hidden><button type="button" data-demo-pause>Pause</button><button type="button" data-demo-replay aria-label="Replay workflow animation">Replay ↻</button></div></div>
+          <div class="demo-architecture" aria-hidden="true">
               <div class="workflow-map">
                 <svg viewBox="0 0 560 610" preserveAspectRatio="none" class="workflow-wires" aria-hidden="true">
                   <path data-wire="plan" d="M213 54H347"/>
@@ -126,50 +101,63 @@
                 <div class="workflow-node node-spec" data-node="spec"><span class="node-icon">≡</span><strong>Specification</strong><small data-node-status>Awaiting prompt</small><span class="node-indicator">○</span></div>
                 <div class="workflow-node node-plan" data-node="plan"><span class="node-icon">⑂</span><strong>Planner</strong><small data-node-status>Tasks + dependencies</small><span class="node-indicator">○</span></div>
                 <div class="workflow-node node-dispatch" data-node="dispatch"><span class="node-icon">✳</span><strong>Orchestrator</strong><small data-node-status>Assign scoped work</small><span class="node-indicator">○</span></div>
-                <div class="workflow-node node-code" data-node="build"><span class="node-icon">⌘</span><strong>Developer agent</strong><small data-node-status>Refund endpoint</small><span class="node-indicator">○</span><span class="spawn-tag">SUB-AGENT</span></div>
+                <div class="workflow-node node-code" data-node="build"><span class="node-icon">⌘</span><strong>Developer agent</strong><small data-node-status>Scoped implementation</small><span class="node-indicator">○</span><span class="spawn-tag">SUB-AGENT</span></div>
                 <div class="workflow-node node-tests" data-node="test"><span class="node-icon">⌁</span><strong>Quality gates</strong><small data-node-status>Behavior checks</small><span class="node-indicator">○</span></div>
-                <div class="workflow-node node-build2" data-node="build2"><span class="node-icon">⌘</span><strong>Test agent</strong><small data-node-status>Retry behavior tests</small><span class="node-indicator">○</span><span class="spawn-tag">SUB-AGENT</span></div>
+                <div class="workflow-node node-build2" data-node="build2"><span class="node-icon">⌘</span><strong>Test agent</strong><small data-node-status>Independent tests</small><span class="node-indicator">○</span><span class="spawn-tag">SUB-AGENT</span></div>
                 <div class="workflow-node node-debug" data-node="debug"><span class="node-icon">⌕</span><strong>Debugger</strong><small data-node-status>Spawned on failure</small><span class="node-indicator">○</span><span class="spawn-tag">SUB-AGENT</span></div>
                 <span class="repair-label">↶ repair request</span>
                 <div class="workflow-node node-review" data-node="review"><span class="node-icon">◇</span><strong>Reviewer sub-agent</strong><small data-node-status>Spawned independently</small><span class="node-indicator">○</span><span class="spawn-tag">NEW SUB-AGENT</span></div>
                 <div class="workflow-node node-human" data-node="human"><span class="node-icon">◎</span><strong>Human review</strong><small data-node-status>Final decision</small><span class="node-indicator">○</span></div>
               </div>
               <div class="graph-legend"><span><i></i>Waiting</span><span><i></i>Running</span><span><i></i>Passed</span><span><i></i>Failed</span></div>
-            </div>
           </div>
-          <div class="demo-caption"><span class="scene-number" data-scene-number>01 / 10</span><div><strong data-scene-title>Type the intent. Press Enter.</strong><p data-scene-description>A plain-language request becomes the specification every agent works from.</p></div><span class="demo-progress" aria-hidden="true"><span></span></span></div>
-          <p class="demo-disclosure">Illustrative orchestration · abbreviated activity labels · sample refund feature</p>
+          <div class="demo-caption"><span class="scene-number" data-scene-number>01 / 10</span><div><strong data-scene-title>Define the specification.</strong><p data-scene-description>Capture the behavior and constraints every agent works from.</p></div><span class="demo-progress" aria-hidden="true"><span></span></span></div>
+          <p class="demo-disclosure">Illustrative workflow</p>
         </div>
       </article>
 
-      <div class="agent-projects highlight-agent-projects" aria-label="Independent work highlight">
-        <article class="agent-card agent-card--case" aria-labelledby="agent-card-1">
-          <img class="agent-card-art" src="assets/images/continuum-card.svg" alt="A long-running case moves through its steps, survives a crash, and resumes without repeating the fix." width="600" height="360" loading="lazy">
-          <p class="agent-card-meta">INDEPENDENT WORK · LONG-RUNNING AGENT FRAMEWORK</p>
-          <h3 id="agent-card-1">Continuum<span>.</span></h3>
-          <p class="agent-card-subtitle">Built to pick up where it left off.</p>
-          <p class="agent-card-description">Built a Google ADK framework for durable, multi-step agent workflows. Persistent sessions restore progress after crashes; idempotent operations prevent duplicate results. Classified retries, model fallback, and reusable feedback rules keep long-running work moving.</p>
-          <p class="agent-card-tags">Google ADK · Durable Execution · Experience-Informed Rules</p>
-          <div class="agent-card-footer"><a class="agent-card-link" href="https://github.com/MythriP/continuum" target="_blank" rel="noopener noreferrer">Explore Continuum on GitHub <span aria-hidden="true">↗</span></a><button type="button" class="agent-card-link case-trigger" data-case-open="case-continuum" aria-haspopup="dialog">Read the case study <span aria-hidden="true">↗</span></button><small>Context, decisions, video and results</small></div>
-        </article>
-      </div>
+      <article class="mcp-feature" aria-labelledby="mcp-feature-title">
+        <div class="feature-intro">
+          <p class="feature-kicker">InRhythm</p>
+          <h3 id="mcp-feature-title">Enterprise MCP and RAG<span>.</span></h3>
+          <p class="feature-description">Route each part of a request to the right source.</p>
+          <p class="feature-contribution">I built a Python MCP server on AWS Lambda with scoped tool authorization and least-privilege IAM. It connects live CRM queries and dated meeting records with semantic document search. The retrieval path uses Amazon Bedrock Titan embeddings and S3 Vectors to return relevant excerpts with source metadata.</p>
+          <div class="impact-stat"><strong>40%</strong><span>faster delivery cycles<small>Internal rollout across Sales and GTM</small></span></div>
+          <ul class="stack-chips" aria-label="Technologies"><li>Python</li><li>MCP</li><li>AWS Lambda</li><li>Amazon Bedrock</li><li>S3 Vectors</li></ul>
+        </div>
+        <figure class="mcp-diagram">
+          <figcaption>Under the hood</figcaption>
+          <div class="mcp-node"><strong>Enterprise workflow</strong><span>Requests business context or evidence</span></div>
+          <div class="mcp-connector" aria-hidden="true">↓</div>
+          <div class="mcp-node mcp-router"><strong>MCP server</strong><span>Checks access and dispatches tool calls</span></div>
+          <div class="mcp-connector" aria-hidden="true">↓</div>
+          <ul class="mcp-branches" aria-label="Available source types">
+            <li class="mcp-node"><strong>Live records</strong><span>CRM queries for current facts</span></li>
+            <li class="mcp-node"><strong>Event history</strong><span>Dated notes and timelines</span></li>
+            <li class="mcp-node"><strong>Semantic search</strong><span>Bedrock embeddings and S3 Vectors</span></li>
+          </ul>
+          <div class="mcp-connector" aria-hidden="true">↓</div>
+          <div class="mcp-node"><strong>Retrieved context</strong><span>Records and source excerpts return to the workflow</span></div>
+        </figure>
+      </article>
       <article id="featured-pinch" class="pinch-feature" aria-labelledby="pinch-feature-title">
         <div class="feature-intro pinch-feature-copy">
-          <p class="feature-kicker">Pinch</p>
-          <h3 id="pinch-feature-title">Building the developer ecosystem<span>.</span></h3>
+          <p class="feature-kicker">Pinch · YC W25</p>
+          <h3 id="pinch-feature-title">Built the developer ecosystem<span>.</span></h3>
           <p class="feature-description">More ways to build <span>with real-time voice.</span></p>
-          <p class="feature-contribution">I packaged and shipped SDKs, integrations, and ready-to-run demos for real-time speech-to-speech translation and audio streaming—making it easier for developers to build with Pinch.</p>
-          <ul class="pinch-deliverables">
-            <li><strong>Workflow integrations</strong><span>n8n · ComfyUI</span></li>
-            <li><strong>Real-time voice integrations</strong><span>LiveKit · Pipecat</span></li>
-            <li><strong>SDK &amp; demo app</strong><span>Python SDK · Node.js demo app</span></li>
-          </ul>
+          <p class="feature-contribution">I owned Pinch’s Python SDK and shipped the LiveKit and Pipecat plugins, streaming examples, and ready-to-run demos that let developers build with real-time speech-to-speech translation.</p>
+          <div class="impact-stat"><strong>10+</strong><span>integrations built on it<small>about 3-second speech-to-speech latency · 90%+ of reported integration issues resolved</small></span></div>
           <div class="pinch-feature-links">
             <a href="https://www.linkedin.com/posts/startpinch_introducing-the-python-sdk-for-pinch-activity-7427003529220861954-OQ7z" target="_blank" rel="noopener noreferrer">View the post on LinkedIn <span aria-hidden="true">↗</span></a>
             <a href="https://github.com/pinch-eng/pinch-python-sdk" target="_blank" rel="noopener noreferrer">Explore the SDK <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div class="pinch-embed-column">
+          <ul class="pinch-deliverables">
+            <li><strong>Workflow integrations</strong><span>n8n · ComfyUI</span></li>
+            <li><strong>Real-time voice integrations</strong><span>LiveKit · Pipecat</span></li>
+            <li><strong>SDK &amp; demo app</strong><span>Python SDK · Node.js demo app</span></li>
+          </ul>
           <div class="pinch-embed-frame">
             <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7427003529220861954?compact=1" title="Mythri’s Pinch Python SDK demo, shared by Pinch on LinkedIn" width="600" height="338" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
           </div>
@@ -210,9 +198,34 @@
           </div>
         </div>
       </dialog>
-    <section id="projects" class="section-shell projects-section">
-      <div class="section-heading"><p class="eyebrow">05 / PROJECTS</p></div>
-      <div class="section-title-row"><h2>Projects.</h2></div>
+      <dialog id="case-workbench" class="case-dialog" aria-labelledby="case-workbench-title">
+        <button type="button" class="case-close" aria-label="Close the AI SDLC Workbench case study">✕</button>
+        <div class="case-scroll">
+          <p class="case-meta">InRhythm · 2026 · Enterprise agentic framework</p>
+          <h2 class="case-title" id="case-workbench-title">AI SDLC Workbench<span>.</span></h2>
+          <p class="case-lede">A shared workbench of agents, skills, MCP integrations, hooks, and automated checks that takes engineers from a written specification to an implementation a person can review with confidence.</p>
+          <div class="case-metric"><strong>35%</strong><span>Shorter review cycles inside a business unit of 3,000+ engineers. Wider rollout is underway.</span></div>
+          <ul class="case-tags" aria-label="Skills and technologies">
+            <li>Python</li><li>Claude Code</li><li>MCP</li><li>Multi-agent orchestration</li><li>Security scanning</li><li>CI/CD</li>
+          </ul>
+          <div class="case-grid">
+            <section><h3>Context</h3><p>Engineering teams were adopting AI coding agents quickly, but reviewers had no reliable way to tell which generated changes were ready. Specs, code, tests, and review lived in different places, so gaps surfaced late, in human review or after merge.</p></section>
+            <section><h3>What the Workbench does</h3><p>An engineer writes a specification with explicit behavior and constraints. A planner audits it and splits the work into tasks. An orchestrator hands scoped tasks to developer and test sub-agents in isolated workspaces. Quality gates run on every change; when one fails, a debugger agent is spawned and its diagnosis feeds the retry. An independent reviewer agent checks the result, and a person makes the final decision with the spec, the changes, and the evidence side by side.</p></section>
+            <section><h3>My part</h3><p>I was one of three engineers on the framework. I built the review workflow, where an independent reviewer agent checks every change against the spec, and the security scans that run on generated code. I tested the framework end to end, then installed it and rolled it out at two enterprise clients, working alongside their engineers until it ran on their own stacks.</p></section>
+            <section><h3>Treated like any other code</h3><ul class="case-stats">
+              <li><strong>Security</strong> and vulnerability scans run on every generated change in CI/CD, before it reaches a reviewer</li>
+              <li><strong>Independent</strong> review by a fresh agent that did not write the code, checked against the original spec</li>
+              <li><strong>2</strong> enterprise client rollouts, installed and supported on their own stacks</li>
+            </ul></section>
+            <section><h3>Engineering decisions</h3><p>Deterministic checks run before any model is asked for an opinion. Review is done by a fresh sub-agent that did not write the code. Failures route back with a diagnosis instead of a blind retry. Human approval stays the last step, never an optional one.</p></section>
+            <section><h3>Results</h3><p>The workflow cut review cycles by 35% within a 3,000+ engineer business unit, and gave reviewers one place to see what is ready and what still needs work. Wider rollout is underway.</p></section>
+          </div>
+          <p class="case-note">Client code is private. The animated walkthrough on this page uses a fictional refund feature.</p>
+        </div>
+      </dialog>
+    <section id="projects" class="section-shell projects-section" aria-labelledby="projects-heading">
+      <div class="section-heading"><p class="eyebrow">02 / FUN WORK</p><span class="handwritten">late nights, good ideas ↴</span></div>
+      <div class="section-title-row"><h2 id="projects-heading">Fun work.</h2></div>
       <div class="project-grid">
         <article class="project-card project-lilac" id="project-wezaap">
           <div class="project-art wezaap-award-art">
@@ -222,7 +235,7 @@
           <div class="project-content">
             <div class="project-meta"><span>01 / APPLIED AI</span><span>HACKATHON WINNER</span></div>
             <h3>WeZaap!</h3>
-            <p class="project-subtitle">Hackathon-winning interview practice.</p>
+            <p class="project-subtitle">Winner, UNT GradInnoHack 2025. Interview practice that talks back.</p>
             <p>Built a multimodal mock-interview platform where candidates practice with voice and video, then get transcripts and AI feedback to make their next answer stronger.</p>
             <div class="tags"><span>RAG</span><span>Speech AI</span><span>Multimodal</span></div>
             <div class="project-links">
@@ -245,32 +258,128 @@
             </div>
             <div class="source-art-footer"><span>PYTHON</span><span>AGENTS</span><span>REMOTION</span></div>
           </div>
-          <div class="project-content"><div class="project-meta"><span>02 / MULTI-AGENT SYSTEM</span><span>INDEPENDENT BUILD</span></div><h3>Source-to-Screen Workflow</h3><p class="project-subtitle">Research in. Reviewed videos out.</p><p>Built a multi-agent pipeline that finds AI/ML research, routes selected topics through human review, and turns approved picks into narrated 9:16 videos through scripting, media, voiceover, and Remotion rendering.</p><div class="tags"><span>Python · FastAPI</span><span>Multi-agent systems</span><span>Remotion</span></div><a class="project-link" href="https://github.com/MythriP/Source-to-Screen-Workflow" target="_blank" rel="noopener noreferrer">Explore the workflow <span>↗</span></a></div>
+          <div class="project-content"><div class="project-meta"><span>02 / AI GTM SYSTEM</span><span>MULTI-AGENT</span></div><h3>AI GTM System</h3><p class="project-subtitle">AI research in. Reviewed launch videos out, in as little as 5 minutes.</p><p>Built a multi-agent pipeline that finds AI/ML research, routes selected topics through human review, and turns approved picks into narrated 9:16 videos through scripting, media, voiceover, and Remotion rendering.</p><div class="tags"><span>Python · FastAPI</span><span>Multi-agent systems</span><span>Remotion</span></div><a class="project-link" href="https://github.com/MythriP/Source-to-Screen-Workflow" target="_blank" rel="noopener noreferrer">Explore the workflow <span>↗</span></a></div>
         </article>
       </div>
-      <div class="agent-projects" aria-label="Agentic and applied AI projects">
-        <article class="agent-card" aria-labelledby="agent-card-2">
-          <img class="agent-card-art" src="assets/images/persistent-memory.svg" alt="Layered memory with selective retrieval of preferences and approved examples." width="600" height="360" loading="lazy">
-          <p class="agent-card-meta">03 / MEMORY SYSTEMS · IN DEVELOPMENT</p>
-          <h3 id="agent-card-2">Persistent Agent Memory<span>.</span></h3>
-          <p class="agent-card-subtitle">The right context, beyond a single session.</p>
-          <p class="agent-card-description">Designing a selective memory system for verified knowledge, user preferences, and approved examples. Focused retrieval, memory consolidation, and retention limits keep useful context available without storing every interaction.</p>
-          <p class="agent-card-tags">SQLite · Context Management · Memory Consolidation</p>
-          <div class="agent-card-footer"><span class="agent-card-link" role="link" aria-disabled="true">Explore the memory architecture <span aria-hidden="true">↗</span></span><small>Link coming soon</small></div>
+      <div class="agent-projects" aria-label="Independent builds">
+        <article class="agent-card agent-card--case" aria-labelledby="agent-card-1">
+          <img class="agent-card-art" src="assets/images/continuum-card.svg" alt="A long-running case moves through its steps, survives a crash, and resumes without repeating the fix." width="600" height="360" loading="lazy">
+          <p class="agent-card-meta">INDEPENDENT BUILD · LONG-RUNNING AGENT FRAMEWORK</p>
+          <h3 id="agent-card-1">Continuum<span>.</span></h3>
+          <p class="agent-card-subtitle">Built to pick up where it left off.</p>
+          <p class="impact-line">Survives crashes and resumes without repeating finished work, then hands a person the final decision.</p>
+          <p class="agent-card-description">Built a Google ADK framework for durable, multi-step agent workflows. Persistent sessions restore progress after crashes; idempotent operations prevent duplicate results. Classified retries, model fallback, and reusable feedback rules keep long-running work moving.</p>
+          <p class="agent-card-tags">Google ADK · Durable Execution · Experience-Informed Rules</p>
+          <div class="agent-card-footer"><button type="button" class="agent-card-link case-trigger" data-case-open="case-continuum" aria-haspopup="dialog">Read the case study <span aria-hidden="true">↗</span></button><small>Context, decisions, video and results</small></div>
         </article>
         <article class="agent-card" aria-labelledby="agent-card-3">
           <img class="agent-card-art" src="assets/images/rufus-office.svg" alt="Concept illustration of the Rufus job matching dashboard and a reviewed resume." width="600" height="360" loading="lazy">
-          <p class="agent-card-meta">04 / APPLIED AI · WORKING PROTOTYPE</p>
+          <p class="agent-card-meta">03 / APPLIED AI · WORKING PROTOTYPE</p>
           <h3 id="agent-card-3">Rufus Office<span>.</span></h3>
-          <p class="agent-card-subtitle">Your career context. A focused application workflow.</p>
-          <p class="agent-card-description">A local job-search command center that brings discovery, evidence-based matching, tailored resumes, and independent review into one workflow—with human approval at the key decisions.</p>
+          <p class="agent-card-subtitle">My job search, run like an office.</p>
+          <p class="agent-card-description">A local, multi-agent office for the job search: it discovers roles, matches them against my real experience with evidence, tailors a resume, and runs an independent review. Nothing goes out without my approval.</p>
           <p class="agent-card-tags">Job Discovery · Resume Tailoring · Human Review</p>
           <div class="agent-card-footer"><span class="agent-card-link" role="link" aria-disabled="true">Step into Rufus Office <span aria-hidden="true">↗</span></span><small>Link coming soon</small></div>
         </article>
       </div>
     </section>
-    <section id="beyond" class="section-shell beyond-section"><div class="section-heading"><p class="eyebrow">06 / THERE’S A WHOLE HUMAN HERE</p><span class="handwritten">not everything fits in a résumé :)</span></div><div class="beyond-grid"><div><h2>Outside<br>the code.</h2><p>I’m drawn to the intersection of logic and artistry. Sometimes that’s an AI experiment. Sometimes it’s a sketch that takes a completely different turn.</p><div class="little-wins"><a href="https://www.credly.com/badges/1874bf32-b7e3-4d1e-8b56-134734c25ecc" target="_blank" rel="noopener noreferrer"><span>✳</span><div><strong>Claude Certified Architect</strong><small>Foundations · see the credential ↗</small></div></a><div><span>↗</span><div><strong>Sharing what I learn</strong><small>AI workshops &amp; mini hackathons for 50+ students.</small></div></div><div><span>✧</span><div><strong>Always a student</strong><small>M.S. Computer Science, UNT · Merit scholarship, three semesters.</small></div></div></div></div><a class="daily-card" href="DailyMy3.html"><div class="daily-card-top"><span>DAILY MY3</span><span aria-hidden="true">↗</span></div><div class="sketch-preview"><img src="assets/css/images/catmy3.jpeg" alt="Mythri's hand-drawn cat" loading="lazy"><span class="handwritten">probably uncool.<br>definitely me.</span><span class="daily-star" aria-hidden="true">✷</span></div><h3>The unstructured zone.</h3><p>Sketches. Side quests. Life updates.<br>Unfiltered. Unoptimized. Unapologetic.</p><span class="daily-card-link">Enter at your own curiosity <span aria-hidden="true">→</span></span></a></div></section>
-    <section id="contact" class="contact-section"><div class="section-shell"><p class="eyebrow">GOT SOMETHING INTERESTING?</p><h2>Have something in mind?<br><em>Let’s make it happen.</em></h2><a class="contact-email" href="mailto:heymythri@gmail.com">heymythri@gmail.com <span aria-hidden="true">↗</span></a><p>Open to opportunities that challenge me, creative collaborations, and relocating.</p><div class="contact-bottom"><span class="handwritten">See you in the next “what if.” ~ My3</span><div><a href="https://github.com/MythriP" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/mythripopuri" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="tel:+19458676543">Call me ↗</a></div></div></div></section>
+    <section id="experience" class="experience-section" aria-labelledby="experience-heading"><div class="section-shell">
+      <div class="section-heading"><p class="eyebrow">03 / EXPERIENCE</p><span class="handwritten">the short version ↴</span></div>
+      <div class="section-title-row experience-title"><h2 id="experience-heading">From enterprise backends<br>to agentic systems people trust.</h2></div>
+      <ol class="role-log">
+        <li class="role" id="work-inrhythm" data-company="InRhythm">
+          <div class="role-when"><span class="role-dot is-now" aria-hidden="true"></span><time>May 2026 — Present</time><small class="now-badge">NOW</small></div>
+          <div class="role-card">
+            <div class="role-head"><img class="experience-logo" src="assets/css/images/inrhythm.svg" alt="" loading="lazy"><h3><strong>InRhythm</strong><span>AI Engineer</span></h3></div>
+            <p>One of three engineers building agent systems for enterprise financial-services clients. I built the review workflow and security scans for our agentic framework and rolled it out at two enterprise clients, plus an MCP server with scoped authorization and core pieces of the company’s internal AI assistant.</p>
+            <p class="role-impact"><strong>35%</strong> shorter review cycles across a 3,000+ engineer business unit</p>
+            <div class="tags"><span>Multi-agent orchestration</span><span>MCP</span><span>Claude Code</span><span>Python</span><span>AWS</span></div>
+          </div>
+        </li>
+        <li class="role" id="work-pinch" data-company="Pinch">
+          <div class="role-when"><span class="role-dot" aria-hidden="true"></span><time>Nov 2025 — May 2026</time></div>
+          <div class="role-card">
+            <div class="role-head"><img class="experience-logo" src="assets/css/images/pinch.png" alt="" loading="lazy"><h3><strong>Pinch <small>YC W25</small></strong><span>Technical Associate, Developer Experience</span></h3></div>
+            <p>Owned the Python SDK and the LiveKit and Pipecat plugins for real-time speech translation, and worked with ML and platform engineers on streaming latency. Most of the job was making it easy for other developers to ship.</p>
+            <p class="role-impact"><strong>10+</strong> integrations supported · about <strong>3s</strong> speech-to-speech</p>
+            <div class="tags"><span>Python SDK</span><span>Real-time AI</span><span>LiveKit · Pipecat</span></div>
+            <a class="experience-demo" href="https://www.linkedin.com/posts/startpinch_introducing-the-python-sdk-for-pinch-activity-7427003529220861954-OQ7z" target="_blank" rel="noopener noreferrer">Watch my demo video <span aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="role" id="work-launchx" data-company="LaunchX">
+          <div class="role-when"><span class="role-dot" aria-hidden="true"></span><time>Jun — Aug 2025</time></div>
+          <div class="role-card">
+            <div class="role-head"><img class="experience-logo" src="assets/css/images/launchx1.jpeg" alt="" loading="lazy"><h3><strong>LaunchX</strong><span>Software Engineer</span></h3></div>
+            <p>Built an LLM-assisted scheduling service that pairs RAG over Pinecone with deterministic constraint solving, plus the dashboard teams used to run it.</p>
+            <p class="role-impact"><strong>70%</strong> less manual planning for 50+ interns</p>
+            <div class="tags"><span>FastAPI</span><span>RAG</span><span>Pinecone</span><span>React</span></div>
+          </div>
+        </li>
+        <li class="role" id="work-berkeley" data-company="UC Berkeley">
+          <div class="role-when"><span class="role-dot" aria-hidden="true"></span><time>Jun — Aug 2024</time></div>
+          <div class="role-card">
+            <div class="role-head"><img class="experience-logo" src="assets/css/images/pic02.jpg" alt="" loading="lazy"><h3><strong>UC Berkeley</strong><span>Data and Technology Intern</span></h3></div>
+            <p>Built a PyTorch recommendation engine and a retrieval-augmented chatbot that helped people find university information.</p>
+            <p class="role-impact"><strong>91%</strong> positive relevance rating</p>
+            <div class="tags"><span>PyTorch</span><span>FastAPI</span><span>PostgreSQL · Redis</span></div>
+          </div>
+        </li>
+        <li class="role" id="work-unt" data-company="UNT">
+          <div class="role-when"><span class="role-dot" aria-hidden="true"></span><time>Aug 2023 — May 2025</time></div>
+          <div class="role-card">
+            <div class="role-head"><img class="experience-logo" src="assets/css/images/lspark1.jpeg" alt="" loading="lazy"><h3><strong>University of North Texas</strong><span>Software Developer, Graduate Assistant</span></h3></div>
+            <p>Built the library’s room-booking system and kept campus services running: AWS apps for 20+ departments and OAuth 2.0 integrations for financial services.</p>
+            <p class="role-impact"><strong>45%</strong> fewer double bookings across 5K+ reservations</p>
+            <div class="tags"><span>Django</span><span>PostgreSQL</span><span>AWS</span><span>OAuth 2.0</span></div>
+          </div>
+        </li>
+        <li class="role" id="work-cognizant" data-company="Cognizant">
+          <div class="role-when"><span class="role-dot" aria-hidden="true"></span><time>Jun 2022 — May 2023</time></div>
+          <div class="role-card">
+            <div class="role-head"><img class="experience-logo" src="assets/css/images/cog.jpg" alt="" loading="lazy"><h3><strong>Cognizant</strong><span>Programmer Analyst</span></h3></div>
+            <p>Where it started: Java and Spring Boot microservices for pharmaceutical content review and compliance, with Kafka, MongoDB, and Jenkins pipelines.</p>
+            <p class="role-impact"><strong>25%</strong> faster release cycle</p>
+            <div class="tags"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>CI/CD</span></div>
+          </div>
+        </li>
+      </ol>
+    </div></section>
+    <section id="education" class="section-shell education-section" aria-labelledby="education-heading">
+      <div class="section-heading"><p class="eyebrow">04 / EDUCATION</p><span class="handwritten">always a student</span></div>
+      <h2 id="education-heading">Education and credentials.</h2>
+      <div class="edu-grid">
+        <div class="edu-col"><h3 class="edu-label">Degrees</h3>
+          <ul class="edu-list">
+            <li><strong>M.S. Computer Science</strong><span>University of North Texas</span><small>2023 — 2025 · GPA <b>3.9 / 4.0</b> · merit scholarship, three semesters</small></li>
+            <li><strong>B.E. Computer Science</strong><span>Vasireddy Venkatadri Institute of Technology</span><small>2019 — 2023</small></li>
+          </ul>
+        </div>
+        <div class="edu-col"><h3 class="edu-label">Credentials &amp; a trophy</h3>
+          <ul class="edu-list">
+            <li><strong><a href="https://www.credly.com/badges/1874bf32-b7e3-4d1e-8b56-134734c25ecc" target="_blank" rel="noopener noreferrer">Claude Certified Architect — Foundations <span aria-hidden="true">↗</span></a></strong><span>Anthropic</span><small>CCA-F</small></li>
+            <li class="is-trophy"><strong>Winner, UNT GradInnoHack 2025</strong><span>For WeZaap!</span><small>Multimodal interview practice</small></li>
+            <li><strong>Teaching what I learn</strong><span>AI workshops &amp; mini hackathons</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="skills" class="section-shell stack-section" aria-labelledby="skills-heading">
+      <div class="section-heading"><p class="eyebrow">05 / MY STACK</p></div>
+      <h2 id="skills-heading">My stack.</h2>
+      <div class="stack-layout">
+        <div class="stack-groups"><div class="stack-group"><h3>Agents</h3><div class="stack-chips-row"><button type="button" data-used="Enterprise agentic framework | AI GTM System | Rufus Office">Multi-agent orchestration</button><button type="button" data-used="Enterprise agentic framework | InRhythm AI assistant (100+ users)">MCP</button><button type="button" data-used="Enterprise agentic framework | InRhythm AI assistant (100+ users)">Claude Code</button><button type="button" data-used="Continuum">Google ADK</button><button type="button" data-used="Agent workflow prototypes">LangGraph</button><button type="button" data-used="Enterprise agentic framework | Continuum | AI GTM System | Rufus Office">Human-in-the-loop</button></div></div><div class="stack-group"><h3>Retrieval & evaluation</h3><div class="stack-chips-row"><button type="button" data-used="Continuum evaluation gates | UC Berkeley relevance ratings">Agent evaluation</button><button type="button" data-used="LaunchX scheduling | WeZaap! | UC Berkeley chatbot">RAG</button><button type="button" data-used="LaunchX scheduling">Pinecone</button><button type="button" data-used="UC Berkeley recommendation engine">PyTorch</button><button type="button" data-used="Enterprise agentic framework | Pinch Python SDK">pytest</button></div></div><div class="stack-group"><h3>Real-time & SDKs</h3><div class="stack-chips-row"><button type="button" data-used="Pinch (10+ integrations)">Python SDK design</button><button type="button" data-used="Pinch plugin">LiveKit</button><button type="button" data-used="Pinch plugin">Pipecat</button><button type="button" data-used="Pinch real-time voice">WebRTC</button></div></div><div class="stack-group"><h3>Platform</h3><div class="stack-chips-row"><button type="button" data-used="Enterprise agentic framework | Continuum | Pinch SDK | LaunchX | AI GTM System">Python</button><button type="button" data-used="AI GTM System (Remotion)">TypeScript</button><button type="button" data-used="LaunchX | UC Berkeley | AI GTM System">FastAPI</button><button type="button" data-used="InRhythm MCP server (IAM) | UNT campus services">AWS</button><button type="button" data-used="Cognizant | AI GTM System">Docker</button><button type="button" data-used="Enterprise agentic framework | Cognizant">CI/CD</button><button type="button" data-used="Cognizant">Java · Spring Boot</button><button type="button" data-used="UNT booking system | UC Berkeley">PostgreSQL</button></div></div></div>
+        <aside class="stack-detail" aria-live="polite"><p class="stack-detail-label">Where I used it</p><h3 data-stack-name>Multi-agent orchestration</h3><ul data-stack-used><li>Enterprise agentic framework</li><li>AI GTM System</li><li>Rufus Office</li></ul></aside>
+      </div>
+    </section>
+    <section id="about" class="section-shell about-section">
+      <div class="section-heading"><p class="eyebrow">06 / ABOUT ME</p><span class="handwritten">the human behind the commits</span></div>
+      <div class="about-grid">
+        <div class="about-side"><h2>About me.</h2><figure class="about-photo"><img src="assets/css/images/m.jpg" alt="Mythri smiling outdoors on a sunny campus" width="580" height="580" loading="lazy"><figcaption class="handwritten">the real me, not in pixels</figcaption></figure></div>
+        <div class="about-copy"><p class="large-copy">Heya!! I’m a person who likes taking a complicated problem and making something useful out of it.</p><p>That might mean an agent workflow, a real-time speech integration, or tracing a stubborn bug until the whole thing finally clicks. <em>I build things, break things (well, strategically),</em> and care about what happens after the demo.</p><p>My work lives where <strong>AI, software, and people</strong> meet. I like the messy middle: turning an idea into a working system, testing the assumptions, and helping someone else feel confident using it.</p><p>Outside the code? Sketches, half-finished experiments, and a proud collection of participation ribbons. <a class="inline-link" href="DailyMy3.html">There’s a whole page for that ↗</a></p></div>
+      </div>
+    </section>
+    <section id="beyond" class="section-shell beyond-section"><div class="beyond-grid"><div><h2>Outside<br>the code.</h2><p>I’m drawn to the intersection of logic and artistry. Sometimes that’s an AI experiment. Sometimes it’s a sketch that takes a completely different turn.</p><p class="beyond-meta">Dallas, TX · happy to relocate</p></div><a class="daily-card" href="DailyMy3.html"><div class="daily-card-top"><span>DAILY MY3</span><span aria-hidden="true">↗</span></div><div class="sketch-preview"><img src="assets/css/images/catmy3.jpeg" alt="Mythri's hand-drawn cat" loading="lazy"><span class="handwritten">probably uncool.<br>definitely me.</span><span class="daily-star" aria-hidden="true">✷</span></div><h3>The unstructured zone.</h3><p>Sketches. Side quests. Life updates.<br>Unfiltered. Unoptimized. Unapologetic.</p><span class="daily-card-link">Enter at your own curiosity <span aria-hidden="true">→</span></span></a></div></section>
+    <section id="contact" class="contact-section"><div class="section-shell"><p class="eyebrow">GOT SOMETHING INTERESTING?</p><h2>Have something in mind?<br><em>Let’s make it happen.</em></h2><a class="contact-email" href="mailto:heymythri@gmail.com">heymythri@gmail.com <span aria-hidden="true">↗</span></a><p>Open to AI Engineer, Applied AI, and Forward Deployed Engineer roles, and to relocating. <a class="inline-link" href="assets/resume/Mythri_Popuri_AI_Engineer.pdf" download="Mythri_Popuri_AI_Engineer.pdf">Download my resume ↓</a></p><div class="contact-bottom"><span class="handwritten">See you in the next “what if.” ~ My3</span><div><a href="https://github.com/MythriP" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/mythripopuri" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="tel:+19458676543">Call me ↗</a></div></div></div></section>
   </main>
   <footer class="site-footer"><span>© <span id="year">2026</span> Mythri Popuri</span><span>Made with intent. And a little chaos.</span><a href="#intro">Back to the top ↑</a></footer>
   <section id="platform-game" aria-label="My3 spark collecting game" hidden>
