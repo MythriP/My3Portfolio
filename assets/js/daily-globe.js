@@ -349,6 +349,11 @@
   document.querySelectorAll('#post-list li.post').forEach(function (li) {
     (li.dataset.images || '').split('|').forEach(function (s) { s = s.trim(); if (s && srcs.indexOf(s) < 0) srcs.push(s); });
   });
+  // extra fun photos that live only on the photo wall, spread through the cycle
+  var list = document.getElementById('post-list');
+  ((list && list.dataset.wallExtra) || '').split('|').forEach(function (s, k) {
+    s = s.trim(); if (s && srcs.indexOf(s) < 0) srcs.splice(Math.min(srcs.length, 4 + k * 9), 0, s);
+  });
   if (!srcs.length) return;
   var wall = document.createElement('div');
   wall.className = 'photo-wall';
